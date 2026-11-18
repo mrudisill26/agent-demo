@@ -1,24 +1,12 @@
 # Interactive Arcade demo standards
 
-These are starting standards for Red Hat learning demos. Refine the copy, approved visual assets, and exceptions as the team develops the workflow.
+Use these standards for a draft made from a learning path in any browser-based environment. The user's request can add or change requirements for a specific demo.
 
-## Opening
+- Keep one meaningful action per interactive step. Use brief titles and captions that help the learner understand what to do or what happened.
+- Use short video scenes when motion helps explain an action. Remove idle waits, loading screens, mistakes, and repeated clicks.
+- Show the successful result before any cleanup.
+- Check each visible frame for credentials, tokens, personal data, and other sensitive information.
+- Preview the complete sequence, including the first and last steps, and test the interactive transitions.
+- Leave a requested draft unpublished. Provide its link and disclose differences from the lesson or steps that could not be completed.
 
-Start with a title slide that names the task and states the learner's expected outcome. Use a short **Start demo** action that leads to the first meaningful interaction.
-
-## Interactive sequence
-
-- Give each interactive step one meaningful learner action and a brief, actionable caption.
-- Use a short video scene when motion explains an action better than a still image. Remove idle time, loading screens, mistakes, and repeated clicks.
-- Show the successful result before any cleanup or teardown.
-- Match the demonstrated steps to the source lesson. Note any substitutions or incomplete steps in the handoff.
-
-## Closing
-
-End with a Red Hat branded outro that summarizes what the learner accomplished and offers one relevant next step. Use only approved branding, copy, and links. The final asset and wording still need to be selected for this repository.
-
-## Review
-
-- Check every frame for credentials, tokens, personal data, and environment-specific details that should not be shared.
-- Preview the complete sequence, including the transition from the opening slide and the final outro.
-- Follow the requested sharing state. Leave a demo unpublished when the user asks for a draft.
+Opening slides, outros, and brand treatments can be added as standards once their content and approved assets are decided. Add them when the user asks for them on a specific demo.
